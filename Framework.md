@@ -1,0 +1,4 @@
+Our desire of creating a hierarchical model with word embeddings and global sentence representations may manifest in a variety of different ways for our variational autoencoder. Initially, we explore an architecture which builds independent latent word representations, in the extreme case turning our model into a bag-of-words type encoder. With the foresight of potential local minima that our model may be trapped in, we then propose a second architecture which makes word embeddings dependent. Some potential novel applications of these models include:
+
+1. Using them as an encoding step for a machine translation model
+2. Exploration of varying sentence structures given a single context
