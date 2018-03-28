@@ -1,1 +1,1 @@
-* [Home](https://github.com/zalperst/graphs-and-NLP/wiki)
+* [Hierarchical VAE based CLM](https://github.com/zalperst/graphs-and-NLP/wiki)
